@@ -1,5 +1,3 @@
-#How to play
-
 ##Player 1 keys
 Up = W
 
