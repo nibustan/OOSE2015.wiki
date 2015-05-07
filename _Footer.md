@@ -1,0 +1,1 @@
+Welcome to Jacob, Hans Emil, and Nicklas' game of Bomberman!
