@@ -7,7 +7,7 @@ Exploding bombs can also destroy the player character and destory beneficial pow
 so players need to be careful and aware of their sorroundings as they play.
 
 Most Bomberman games have a Multiplayer mode, where there are several player characters on an enclosed map.
-The goal of the multiplayer mode, is to strategically out-maneuver the other players and destory them.
+The goal of the multiplayer mode, is to strategically out-maneuver the other players and destroy them.
 The goal isn't to destroy the other players, as much as it is about being the last man alive. 
 Points are scored for each Round in which a player is the last one standing.
 The first player who reaches a certain score is declared the winner of the game.
