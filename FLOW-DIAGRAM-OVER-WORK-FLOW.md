@@ -1,1 +1,3 @@
-test
+The work flow of this project has mainly used a traditional Waterfall model. Each participating programmer chose their own assignment and worked from there on. The assignments were pre-defined in the requirements phase: what did we need. After that we structured the fundamental parts of the game; getting Tiled to work, adding methods and so on. After that, the coding initiated and we sat together most of the time, where each group member worked on their assigned objective. 
+
+In the end we found the solution kind of lacking, as we had some communication issues going on in the group. It was however, in the last couple of days before the deadline, fixed and the code was put to together by all programmers in a more symbiotic manner where we sat together. 
