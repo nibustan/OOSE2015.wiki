@@ -6,7 +6,9 @@ The pillars block the fires path which move: Up, Down, Right and Left between th
 In an mirrored pattern there a placed destructible boxes which the players must destroy before being able to reach each other.
 
 -The power ups are the following:
+
 1. Increase bombs blast radius
+
 2. Increase amount of bombs active at a time
 
 Vice versa with the power downs.
