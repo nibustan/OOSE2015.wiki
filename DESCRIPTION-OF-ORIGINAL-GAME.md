@@ -1,7 +1,7 @@
 The original Bomberman game was developed by Hudson Soft and published by Konami in 1983.
 "Bomberman" is a franchise that is legally owned by Konami. As such, all rights are reserved by Konami and we do not own this IP.
 
-![](http://upload.wikimedia.org/wikipedia/en/thumb/d/dc/BombermanPanicBomber_frontcover.png/250px-BombermanPanicBomber_frontcover.png)
+![](http://upload.wikimedia.org/wikipedia/en/thumb/d/dc/BombermanPanicBomber_frontcover.png/250px-BombermanPanicBomber_frontcover.png) http://sydlexia.com/imagesandstuff/nes100/bomberman.png
 
 The general goal throughout the games (of which there are several) is to complete the levels
 by strategically placing bombs in order to remove obstacles and destroy enemies.
