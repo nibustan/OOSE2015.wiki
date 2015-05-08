@@ -7,5 +7,3 @@ Bomb down = You can now place less bombs at the same time.
 Fire up = The range of the fire from the bomb explosion increase.
 
 Fire down = The range of the fire from the bomb explosion decreases.
-
-Power bomb = Your bombs fire range is increased to the max. 
